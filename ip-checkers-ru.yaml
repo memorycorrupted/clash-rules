@@ -2,3 +2,13 @@ payload:
   - DOMAIN-SUFFIX,ip.mail.ru
   - DOMAIN-SUFFIX,ipv4-internet.yandex.net
   - DOMAIN-SUFFIX,ipv6-internet.yandex.net
+  - DOMAIN-SUFFIX,myip.ru
+  - DOMAIN-SUFFIX,yoip.ru
+  - DOMAIN-SUFFIX,kakoyip.ru
+  - DOMAIN-SUFFIX,whois-service.ru
+  - DOMAIN-SUFFIX,2whois.ru
+  - DOMAIN-SUFFIX,ip-whois.ru
+  - DOMAIN-SUFFIX,ipgeobase.ru
+  - DOMAIN-SUFFIX,proverit-ip.ru
+  - DOMAIN-SUFFIX,ip-score.com
+  - DOMAIN-SUFFIX,speed-tester.info
